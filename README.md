@@ -15,16 +15,19 @@ I build practical full-stack web applications, AI/RAG workflows, internal enterp
 
 ---
 
-#### Featured Open-Source Projects
+#### Featured Open-Source Projects — AI Engineering & Developer Tooling
 
 - **[Gemini Neko Pet](https://github.com/solomonzhao2-cyber/gemini-neko-pet)** *(Swift · Three.js · VRM · macOS)*  
   Native macOS 3D AI coding companion that hooks into Claude Code, Google Antigravity, and Codex to surface completion, confirmation, and error notifications across interactive 3D rooms, animated, and low-CPU minimal modes.
 
+- **[Agent Commit Gate](https://github.com/solomonzhao2-cyber/agent-commit-gate)** *(Python · Git Hooks)*  
+  Zero-dependency Git `pre-commit` & `PreToolUse` gate requiring an independent clean-context reviewer `PASS` receipt matching the exact SHA-256 of staged files.
+
 - **[Grandma QA (`grandma-qa`)](https://github.com/solomonzhao2-cyber/grandma-qa)** *(Python · Shell · GitHub Actions)*  
   Read-only pre-release delivery package QA gate & AI agent skill testing built apps from a completely non-technical user's perspective before shipping, backed by a zero-dependency CLI and CI smoke tests.
 
-- **[Agent Commit Gate](https://github.com/solomonzhao2-cyber/agent-commit-gate)** *(Python · Git Hooks)*  
-  Zero-dependency Git `pre-commit` & `PreToolUse` gate requiring an independent clean-context reviewer `PASS` receipt matching the exact SHA-256 of staged files.
+- **[Godot Headless Gate](https://github.com/solomonzhao2-cyber/godot-headless-gate)** *(Python · Bash · GDScript · CI)*  
+  Cross-platform headless CI gate, monotonic architecture ratchet guard (`ArchGuard`), static determinism scanner, and `lsof`/`/proc`-safe sandbox manager extracted from a 197-suite AI-assisted Godot 4 project.
 
 - **[Cross-Platform Delivery Skill](https://github.com/solomonzhao2-cyber/cross-platform-delivery-skill)** *(Python · macOS → Windows Packaging)*  
   AI coding agent skill, pure-ASCII `.bat` bootstrapper, and deterministic ZIP header byte verifier eliminating cross-platform encoding, path, and antivirus delivery traps.
@@ -34,6 +37,15 @@ I build practical full-stack web applications, AI/RAG workflows, internal enterp
 
 - **[Antigravity Minimal Rules](https://github.com/solomonzhao2-cyber/antigravity-minimal-rules)** *(Agent Engineering)*  
   Intentionally lean 7-line, zero-overhead engineering guardrail plugin tailored for Google Antigravity.
+
+---
+
+#### Systems Simulation, Data Visualization & Graphics
+
+- **[Medieval Macro-Economy Ablation Study](https://github.com/solomonzhao2-cyber/medieval-macro-economy-sim)** · **[Live Interactive Report](https://solomonzhao2-cyber.github.io/medieval-macro-economy-sim/)** *(Python · Zero-CDN SVG/JS · GitHub Pages)*  
+  Telemetry archive, deterministic log parser, and interactive 4-stage ablation report across 7 × 100-day Monte Carlo runs (`38` rebellions, `142` territory flips), showing how coupled negative-feedback loops curb faction snowballing without breaking scorched-earth attrition.
+
+- *Also built:* **[Godot 4 Nordic Watercolor & Depth-Ink Shaders](https://github.com/solomonzhao2-cyber/godot4-watercolor-ink-shaders)** *(GLSL · Godot 4.3+ `Forward+` — 6 zero-photo-texture stylized spatial shaders & interactive 3D showcase)*.
 
 ---
 
@@ -52,9 +64,9 @@ I build practical full-stack web applications, AI/RAG workflows, internal enterp
 
 #### Core Stack
 
-- **Languages:** Python, TypeScript, Java, SQL, Swift, R
+- **Languages:** Python, TypeScript, Java, SQL, Swift, GDScript, R
 - **Backend & Data:** FastAPI, Flask, SQLAlchemy, PostgreSQL (`pgvector`), SQLite (WAL), Docker, pandas
-- **Frontend & 3D:** React, Tailwind CSS, Vite, Three.js, Godot 4
+- **Frontend & 3D:** React, Tailwind CSS, Vite, SVG/Canvas, Three.js, Godot 4 / GLSL
 - **AI & Engineering:** LLM APIs (OpenAI / Claude / Gemini / Ollama), RAG, `sqlglot`, `sherpa-onnx`, Git / GitHub Actions, `pytest` / JUnit
 
 ---
