@@ -18,7 +18,7 @@ I build practical full-stack web applications, AI/RAG workflows, internal enterp
 #### Featured Open-Source Projects — AI Engineering & Developer Tooling
 
 - **[Gemini Neko Pet](https://github.com/solomonzhao2-cyber/gemini-neko-pet)** *(Swift · Three.js · VRM · macOS)*  
-  Native macOS 3D AI coding companion that hooks into Claude Code, Google Antigravity, and Codex to surface completion, confirmation, and error notifications across interactive 3D rooms, animated, and low-CPU minimal modes.
+  Native macOS 3D AI coding companion that hooks into Claude Code, Google Antigravity, and Codex to surface completion, confirmation, and error notifications with interactive 3D rooms plus animated and low-CPU minimal modes.
 
 - **[Agent Commit Gate](https://github.com/solomonzhao2-cyber/agent-commit-gate)** *(Python · Git Hooks)*  
   Zero-dependency Git `pre-commit` & `PreToolUse` gate requiring an independent clean-context reviewer `PASS` receipt matching the exact SHA-256 of staged files.
@@ -45,20 +45,17 @@ I build practical full-stack web applications, AI/RAG workflows, internal enterp
 - **[Medieval Macro-Economy Ablation Study](https://github.com/solomonzhao2-cyber/medieval-macro-economy-sim)** · **[Live Interactive Report](https://solomonzhao2-cyber.github.io/medieval-macro-economy-sim/)** *(Python · Zero-CDN SVG/JS · GitHub Pages)*  
   Telemetry archive, deterministic log parser, and interactive 4-stage ablation report across 7 × 100-day Monte Carlo runs (`38` rebellions, `142` territory flips), showing how coupled negative-feedback loops curb faction snowballing without breaking scorched-earth attrition.
 
-- *Also built:* **[Godot 4 Nordic Watercolor & Depth-Ink Shaders](https://github.com/solomonzhao2-cyber/godot4-watercolor-ink-shaders)** *(GLSL · Godot 4.3+ `Forward+` — 6 zero-photo-texture stylized spatial shaders & interactive 3D showcase)*.
+- *Also built:* **[Godot 4 Nordic Watercolor & Depth-Ink Shaders](https://github.com/solomonzhao2-cyber/godot4-watercolor-ink-shaders)** *(GDShader · Godot 4.3+ `Forward+` / `Mobile` — 6 zero-photo-texture stylized spatial shaders & interactive 3D showcase)*.
 
 ---
 
 #### Selected University & Foundation Projects
 
-- **[Auckland Music Web App](https://github.com/solomonzhao2-cyber/auckland-music-web-app)** *(Python · Flask · Agile/Scrum · COMPSCI 235)*  
-  Full-stack playlist management, search, and review web app built in a Scrum team; implemented core backend domain models and storage using feature branches and PR reviews.
+- **[Auckland Music Web App](https://github.com/solomonzhao2-cyber/auckland-music-web-app)** *(Python · Flask · Agile/Scrum · COMPSCI 235 — Architecture summary; source kept private per University of Auckland academic integrity policy)*  
+  Full-stack playlist management, search, and music review web app built in a Scrum team; implemented core backend domain models and storage for favourites, ratings, and comments using feature branches and PR reviews.
 
-- **[Meowdoku (`java-guessing-game`)](https://github.com/solomonzhao2-cyber/java-guessing-game)** *(Java · OOP · JUnit)*  
-  Interactive logic puzzle built around modular OOP interfaces and strategy patterns with automated unit tests.
-
-- **[NZ Property Market Analysis](https://github.com/solomonzhao2-cyber/My_Portfolio_Project)** *(Python · pandas · seaborn)*  
-  Comparative analysis and visualization of Auckland & Hamilton property price and transaction volume trends.
+- **[Meowdoku (`java-guessing-game`)](https://github.com/solomonzhao2-cyber/java-guessing-game)** *(Java · OOP · CLI)*  
+  Console logic puzzle built around an abstract base class (`Player`), concrete domain classes (`GameBoard`, `Cell`, `Position`), and code-swappable player strategy subclasses (`HumanPlayer`, `SequentialPlayer`, `RandomPlayer`) on a 4×4 board.
 
 ---
 
